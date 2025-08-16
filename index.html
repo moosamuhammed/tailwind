@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <nav class="flex fixed w-full z-50 items-center justify-between px-6 py-4 bg-blue-950">
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+      <!-- Replace with your logo image -->
+      <img src="https://cdbaby.com/wp-content/themes/cdbaby_theme/assets/images/svgs/CDB_Logo_BlueSmall.svg" alt="Logo"
+        class="h-8">
+    </div>
+
+    <!-- Menu Items -->
+    <div class=" md:flex hidden  items-center space-x-8 text-white font-semibold">
+      <a href="#" class="hover:text-gray-300">Music Distribution</a>
+      <a href="#" class="hover:text-gray-300">CDB Boost</a>
+      <a href="#" class="hover:text-gray-300">Pricing</a>
+      <a href="#" class="hover:text-gray-300">Log In</a>
+    </div>
+
+    <!-- Get Started Button -->
+    <div>
+      <a href="#" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-2 px-4 rounded">
+        GET STARTED
+      </a>
+    </div>
+  </nav>
+
+
+
+  <div class="relative w-full h-screen overflow-hidden">
+    <!-- Video -->
+    <video class="absolute top-0 left-0 w-full h-full object-cover" autoplay loop muted playsinline>
+      <source src="CDB_Homepage_0223_HeroBackgroundVideo_03.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay content -->
+    <div
+      class="absolute top-12 left-0 flex flex-col lg:ml-20 lg:mt-14 text-lg/8 w-full h-screen text-yellow-600 bg-transparent p-6">
+      <h1 class="font-extrabold text-2xl md:text-4xl  lg:text-6xl mb-4">
+        Your music <br>deserves to be heard.
+      </h1>
+      <p class="mb-6 max-w-lg text-white font-serif text-2xl">
+        Distribute your music starting at $9.99 per release. No annual subscription fees.
+      </p>
+      <button
+        class="bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg hover:bg-yellow-500 transition w-[150px]">
+        Get Started
+      </button>
+    </div>
+  </div>
+  <!-- section 2 -->
+  <div class="w-full h-[300px] bg-blue-700 flex flex-col justify-center items-center text-center text-white px-4">
+    <h1 class="font-extrabold text-2xl md:text-4xl lg:text-6xl mb-4">
+      Distribute Your Music
+    </h1>
+    <p class="text-xl md:text-2xl mb-8 text-yellow-600">
+      WORLDWIDE TO 150+ TOP PLATFORMS
+    </p>
+    <img src="https://cdbaby.com/wp-content/themes/cdbaby_theme/assets/images/spotify-25/brands-dsk.png"
+      alt="Music Platforms" class="w-4/5 max-w-4xl">
+    <p class="underline decoration-1 text-xl hover:text-yellow-600">see all platforms</p>
+  </div>
+
+  <!-- section 3 -->
+  <div
+    class="bg-[url('https://cdbaby.com/wp-content/themes/cdbaby_theme/assets/images/spotify-25/blue-gradient-bg.jpg')] bg-cover bg-center w-full min-h-screen flex flex-col items-center justify-center px-4 py-10">
+
+    <div class="text-center mb-8">
+      <h1 class="text-lg md:text-xl font-bold text-white tracking-wide">HOW TO DISTRIBUTE</h1>
+      <h2 class="text-yellow-400 text-3xl md:text-6xl font-extrabold">with CD Baby</h2>
+    </div>
+
+   
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl w-full">
+
+      
+      <div class="flex flex-col items-center text-center p-4 bg-transparent rounded-lg">
+        <img class="w-12 mb-3" src="https://cdbaby.com/wp-content/uploads/2025/06/create.png" alt="Create account icon">
+        <h3 class="font-semibold text-yellow-400 text-lg md:text-2xl mb-1">1. Create a CD Baby account</h3>
+        <p class="text-white text-base md:text-lg">to begin your release.</p>
+      </div>
+
+    
+      <div class="flex flex-col items-center text-center p-4 bg-transparent rounded-lg">
+        <img class="w-12 mb-3" src="https://cdbaby.com/wp-content/uploads/2025/06/upload.png" alt="Upload tracks icon">
+        <h3 class="font-semibold text-yellow-400 text-lg md:text-2xl mb-1">2. Upload your tracks</h3>
+        <p class="text-white text-base md:text-lg">cover art and metadata. Choose your release date and then submit.</p>
+      </div>
+
+    
+      <div class="flex flex-col items-center text-center p-4 bg-transparent rounded-lg">
+        <img class="w-12 mb-3" src="https://cdbaby.com/wp-content/uploads/2025/06/reviews.png"
+          alt="Review process icon">
+        <h3 class="font-semibold text-yellow-400 text-lg md:text-2xl mb-1">3. Our expert team reviews</h3>
+        <p class="text-white text-base md:text-lg">your release and delivers it to all 150+ streaming platforms,
+          including Spotify and Apple Music.</p>
+      </div>
+
+      
+      <div class="flex flex-col items-center text-center p-4 bg-transparent rounded-lg">
+        <img class="w-12 mb-3" src="https://cdbaby.com/wp-content/uploads/2025/06/track.png" alt="Track streams icon">
+        <h3 class="font-semibold text-yellow-400 text-lg md:text-2xl mb-1">4. Track your streams and grow</h3>
+        <p class="text-white text-base md:text-lg">your audience. CD Baby gets you paid for every stream and download.
+        </p>
+      </div>
+
+    </div>
+
+    
+    <div class="mt-10">
+      <button
+        class="bg-yellow-500 text-black font-semibold px-8 py-3 rounded-lg hover:bg-yellow-600 transition-colors duration-300">
+        Get Started
+      </button>
+    </div>
+
+  </div>
+  <!-- section 4 -->
+  <div
+    class="text-center bg-[url('https://cdbaby.com/wp-content/uploads/2022/05/CDB_Campaigns_0522Rotor_Homepage_Texture.jpg')] bg-cover bg-center py-16 px-6">
+
+    <h1 class="text-3xl md:text-5xl font-bold text-yellow-400 mb-12">Why CD Baby?</h1>
+
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-6xl mx-auto text-center">
+
+
+      <div class="flex flex-col items-center p-6 rounded-2xl ">
+        <img src="https://cdbaby.com/wp-content/uploads/2025/04/dollar-300x120.png" alt="Dollar Icon" class="h-20 mb-4">
+        <h2 class="text-lg md:text-2xl text-yellow-400 font-semibold mb-2">One-time payment per release</h2>
+        <p class="text-white/90 text-sm md:text-base">
+          We believe in simple pricing: only $9.99 per single or $14.99 per album, with no annual fees or hidden costs.
+        </p>
+      </div>
+
+
+      <div class="flex flex-col items-center p-6 rounded-2xl ">
+        <img src="https://cdbaby.com/wp-content/uploads/2025/04/graph.png" alt="Graph Icon" class="h-20 mb-4">
+        <h2 class="text-lg md:text-2xl text-yellow-400 font-semibold mb-2">Invested in your success</h2>
+        <p class="text-white/90 text-sm md:text-base">
+          After your music release, we only make money when you make money. And when you do, you keep over 90%.
+        </p>
+      </div>
+
+
+      <div class="flex flex-col items-center p-6 rounded-2xl">
+        <img src="https://cdbaby.com/wp-content/uploads/2025/04/Notes.png" alt="Notes Icon" class="h-20 mb-4">
+        <h2 class="text-lg md:text-2xl text-yellow-400 font-semibold mb-2">Built by musicians, for musicians</h2>
+        <p class="text-white/90 text-sm md:text-base">
+          Since 1998, CD Baby has paid over $1 billion to independent artists.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="mt-12">
+      <button class="bg-yellow-400 text-black font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition">
+        Get Started
+      </button>
+    </div>
+  </div>
+
+  <!-- section 5 -->
+  <div
+    class="h-screen w-full bg-[url('https://cdbaby.com/wp-content/uploads/2022/07/LeadCapture_BG_yellow.jpg')] bg-cover bg-center flex bg-fixed items-center justify-center">
+    <div class=" p-8   max-w-2xl w-full text-center">
+      <h1 class="font-bold text-2xl md:text-4xl text-white mb-6">
+        Subscribe to receive DIY Musician tips, special offers, and more.
+      </h1>
+      <form class="flex flex-col sm:flex-row items-center gap-3">
+        <input type="email" placeholder="Enter your email"
+          class="flex-1 w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-400">
+        <button type="submit" class="bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600 transition">
+          Submit
+        </button>
+      </form>
+    </div>
+  </div>
+  <!-- section 6 -->
+  <div class="bg-[#2D0F80] flex justify-center items-center min-h-screen px-4">
+    <section class="max-w-6xl w-full mx-auto py-12 text-white relative">
+
+
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-bold">What artists are saying</h2>
+        <p class="text-yellow-400 font-semibold mt-2 tracking-wide">ABOUT CD BABY</p>
+      </div>
+
+
+      <div class="flex flex-col md:flex-row items-center justify-center gap-10">
+
+
+        <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-white ">
+          <img src="https://cdbaby.com/wp-content/uploads/2024/04/Testimonials_LAMIC.png" alt="Artist"
+            class="w-full h-full object-cover grayscale">
+        </div>
+
+
+        <div class="max-w-xl text-center md:text-left">
+          <p class="text-lg md:text-xl ">
+            “If you’re an artist looking for an easy and effective platform to release your music, don’t hesitate — go
+            with CD Baby!”
+          </p>
+          <h3 class="mt-6 text-xl font-bold">LAMIC</h3>
+          <p class="text-lg opacity-90">Producer, DJ, and composer</p>
+        </div>
+      </div>
+
+
+      <div class="absolute left-2 top-1/2 ">
+        <button
+          class="bg-transparent border-2 border-yellow-400 rounded-full p-2 hover:bg-yellow-400 hover:text-[#2D0F80] ">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="absolute right-2 top-1/2">
+        <button
+          class="bg-transparent border-2 border-yellow-400 rounded-full p-2 hover:bg-yellow-400 hover:text-[#2D0F80] ">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+    </section>
+  </div>
+  <!-- section 7 icons -->
+  <div class="flex flex-wrap items-center justify-center gap-1 sm:gap-7 md:gap-10 w-full bg-blue-300 text-black p-6 sm:p-8 md:p-10">
+
+  <i class="fa-brands fa-instagram border-2 border-black rounded-full w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center text-xl sm:text-2xl md:text-3xl hover:bg-black hover:text-blue-300 transition duration-300"></i>
+
+  <i class="fa-brands fa-youtube border-2 border-black rounded-full w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center text-xl sm:text-2xl md:text-3xl hover:bg-black hover:text-blue-300 transition duration-300"></i>
+
+  <i class="fa-brands fa-threads border-2 border-black rounded-full w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center text-xl sm:text-2xl md:text-3xl hover:bg-black hover:text-blue-300 transition duration-300"></i>
+
+  <i class="fa-brands fa-tiktok border-2 border-black rounded-full w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center text-xl sm:text-2xl md:text-3xl hover:bg-black hover:text-blue-300 transition duration-300"></i>
+
+  <i class="fa-brands fa-facebook border-2 border-black rounded-full w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 flex items-center justify-center text-xl sm:text-2xl md:text-3xl hover:bg-black hover:text-blue-300 transition duration-300"></i>
+
+</div>
+<!-- section 8 footer -->
+<!-- Footer -->
+  <footer class="bg-[#2a2a2a] py-10 px-6 md:px-20">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10 text-sm">
+
+      <!-- Logo -->
+      <div class="flex flex-col items-start">
+        <div class="text-4xl font-bold"><img src="https://cdbaby.com/wp-content/themes/cdbaby_theme/assets/images/svgs/CDB_Logo_BlueSmall.svg" alt="Logo"
+        class="h-8"></div>
+        <p class="text-xs mt-2 text-gray-300">a DOWNTOWN company</p>
+      </div>
+
+      <!-- Company Info -->
+      <div>
+        <h3 class="font-bold mb-3 text-white">COMPANY INFO</h3>
+        <ul class="space-y-2 text-[#f5b82e]">
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Brand Guidelines</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">Downtown Music</a></li>
+        </ul>
+      </div>
+
+      <!-- CD Baby Brands -->
+      <div>
+        <h3 class="font-bold mb-3  text-white">CD BABY BRANDS</h3>
+        <ul class="space-y-2 text-[#f5b82e]">
+          <li><a href="#">Show.co</a></li>
+          <li><a href="#">HearNow</a></li>
+          <li><a href="#">CD Baby Disc Manufacturing</a></li>
+          <li><a href="#">CD Baby Download Portal</a></li>
+        </ul>
+      </div>
+
+      <!-- Promotion Resources -->
+      <div>
+        <h3 class="font-bold mb-3  text-white">PROMOTION RESOURCES</h3>
+        <ul class="space-y-2 text-[#f5b82e]">
+          <li><a href="#">Promote Your Music</a></li>
+          <li><a href="#">DIY Musician Blog</a></li>
+          <li><a href="#">DIY Musician Podcast</a></li>
+          <li><a href="#">Free Musician Guides</a></li>
+          <li><a href="#">CD Baby Stages</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h3 class="font-bold mb-3  text-white">LEGAL</h3>
+        <ul class="space-y-2 text-[#f5b82e]">
+          <li><a href="#">Artist Agreement</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Reporting Infringement</a></li>
+          <li><a href="#">Legal Agreements</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Note -->
+    <div class="text-center mt-10">
+      <a href="#" class="text-[#00bcd4] text-sm">Do Not Sell or Share My Personal Information</a>
+    </div>
+  </footer>
+
+</body>
+
+</html>
